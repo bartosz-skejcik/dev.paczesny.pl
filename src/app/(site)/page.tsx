@@ -17,6 +17,13 @@ import { ViewTransition } from "react"
 
 const workItems: Item[] = [
   {
+    title: "Paczesny Dev",
+    role: "founder",
+    description:
+      "mobile apps (iOS and Android), websites, dashboards and AI automations for businesses",
+    href: "https://paczesny.dev/",
+  },
+  {
     title: "MGW",
     role: "IT specialist",
     period: "aug 2025 - present",
