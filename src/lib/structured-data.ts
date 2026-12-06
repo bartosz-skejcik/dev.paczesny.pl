@@ -90,6 +90,7 @@ export function buildPersonSchema({
     "https://x.com/_j5on",
     "https://github.com/bartosz-skejcik",
     "https://www.linkedin.com/in/bartosz-skejcik",
+    "https://paczesny.dev/",
   ],
   email = "mailto:bartek@paczesny.pl",
   skills = [
